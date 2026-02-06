@@ -1,0 +1,13 @@
+{
+  "name": "about-pdf",
+  "version": "1.0.0",
+  "description": "Everything about PDF — free tools, guides, and resources for working with PDF files in your browser.",
+  "homepage": "https://aboutpdf.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/about-pdf"
+  },
+  "keywords": ["pdf","pdf-tools","pdf-guide","pdf-resources","free-pdf","about-pdf"],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT"
+}
